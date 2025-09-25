@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dante's Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Cabeçalho com Navegação -->
+    <header>
+        <div class="container">
+            <nav>
+                <img src="Assets/Limbus Company.png" class="logo" a href="#" ></a>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Cases</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Face the Sin, Save the EGO</h1>
+            <p>Dealing with The Distortion Since the Expulsion of The Library</p>
+            <a href="#projects" class="btn">See Resolved Cases</a>
+        </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>About the Manager</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-img">
+                    <img src="Assets/DanteArt.png" alt="Foto do Artista">
+                </div>
+                <div class="about-text">
+                    <h3>Dante</h3>
+                    <p>Manager and Commander of Limbus Company's LCB Department.</p>
+                    <p>In Charge of Commanding 12 'Sinners' in Battle.</p>
+                    <p>Tasked with Finding the Golden Boughs, The Remnants of the Fallen L. Corp's Energy Reserves.</p>
+                    <p>Deals with Cases of the Distortion Along with the 12 'Sinners'.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Projetos -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-title">
+                <h2>Resolved Cases</h2>
+            </div>
+            <div class="gallery">
+                <!-- Projeto 1 -->
+                <div class="gallery-item">
+                    <img src="Assets/Papa Bongy.png" alt="Design de Interface" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h3>Papa Bongy</h3>
+                        <p>At K. Corp. Returned to Normalcy</p>
+                    </div>
+                </div>
+                
+                <!-- Projeto 2 -->
+                <div class="gallery-item">
+                    <img src="Assets/Bamboo Hatted Kim.png" alt="Identidade Visual" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h3>Bamboo-Hatted Kim</h3>
+                        <p>At T. Corp. Returned to Normalcy</p>
+                    </div>
+                </div>
+                
+                <!-- Projeto 3 -->
+                <div class="gallery-item">
+                    <img src="Assets/Time Ripper.png" alt="Ilustração Digital" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h3>The Time Ripper</h3>
+                        <p>At T.Corp. Under the Wing's Care</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Send us a Case!</h3>
+                    <p><i class="fas fa-envelope"></i> LimbusCompany@gmail.com</p>
+                    <p><i class="fas fa-phone"></i> +55 (55) 0210-1314</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Varied, The City</p>
+                    
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-behance"></i></a>
+                        <a href="#"><i class="fab fa-dribbble"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" placeholder="Your Full Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" placeholder="Your E-mail" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Menssage</label>
+                            <textarea id="message" placeholder="How can We Help you?" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Request Case</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2023 Limbus Company - All Rights Reserved</p>
+                <a href="#home" class="back-to-top">
+                    <i class="fas fa-arrow-up"></i> Back to Top
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
